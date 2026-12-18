@@ -5,9 +5,9 @@
 <h3 align="center">Robotics • Embedded Control • CAD & 3D Prototyping • Computer Vision</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINK"><img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=B22222" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=gmail&logoColor=B22222" /></a>
-  <a href="https://youtube.com/@YOUR_CHANNEL"><img src="https://img.shields.io/badge/YouTube-0D0D0D?style=for-the-badge&logo=youtube&logoColor=B22222" /></a>
+  <a href="https://www.instagram.com/cinegraph_jihad?cnvx=MWJqZ3o2MmZqcXlvYg%3D%3D&utm_source=qr"><img src="https://img.shields.io/badge/Instagram-0D0D0D?style=for-the-badge&logo=instagram&logoColor=B22222" /></a>
+  <a href="https://www.facebook.com/share/1FeNXH6w4H/?mibextid=wwXIfr"><img src="https://img.shields.io/badge/Facebook-0D0D0D?style=for-the-badge&logo=facebook&logoColor=B22222" /></a>
+  <a href="mailto:khanjihad085@gmail.com"><img src="https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=gmail&logoColor=B22222" /></a>
 </p>
 
 ---
