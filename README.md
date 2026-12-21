@@ -38,9 +38,10 @@
 
 | Project | Domain | Stack | Status |
 | :--- | :--- | :--- | :--- |
-| **[Project 1: Name](https://github.com/maroon-circuit/repo-1)** | Embedded Control | ESP32, C++, PID, IMU | Completed |
-| **[Project 2: Name](https://github.com/maroon-circuit/repo-2)** | CAD & Prototyping | Fusion 360, 3D Printing | Completed |
-| **[Project 3: Name](https://github.com/maroon-circuit/repo-3)** | Vision / Simulation | Python, OpenCV / ROS 2 | In Progress |
+| **[esp8266-hw630-oled](https://github.com/maroon-circuit/esp8266-hw630-oled)** | Embedded Control | ESP8266, C++, I2C OLED | In Progress |
+| **PID Rover (Planned)** | Control Theory | ESP32, C++, IMU, 3D Printed | Planned |
+| **Vision Tracker (Planned)** | Computer Vision | Python, OpenCV, Raspberry Pi | Planned |
+
 
 ---
 
